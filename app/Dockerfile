@@ -17,5 +17,9 @@ COPY --from=build /app/build/libs/shoplite.jar app.jar
 # Chuyển sang user shop
 USER shop
 
+# Phiên bản ứng dụng (mặc định dev, truyền qua build-arg khi release)
+ARG APP_VERSION=dev
+ENV APP_VERSION=${APP_VERSION}
+
 EXPOSE 8080
 ENTRYPOINT ["java", "-jar", "app.jar"]
