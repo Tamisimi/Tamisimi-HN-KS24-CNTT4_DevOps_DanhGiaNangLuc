@@ -1,8 +1,8 @@
 # Bài làm DevOps – ShopLite
 
-Họ tên:
-Mã sinh viên:
-Lớp:
+Họ tên:Phạm Quốc Lộc
+Mã sinh viên:PTIT-HN-097
+Lớp:HN-KS24-CNTT4
 Repository: https://github.com/Tamisimi/Tamisimi-HN-KS24-CNTT4_DevOps_DanhGiaNangLuc
 
 ## Pha 1 (không dùng AI) – tự đánh dấu phần đã push trước mốc 1
