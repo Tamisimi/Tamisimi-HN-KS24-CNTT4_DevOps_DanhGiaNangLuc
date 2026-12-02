@@ -8,3 +8,7 @@ build/
 .vscode/
 .DS_Store
 *.log
+
+# Enviroment files
+.env
+**/.env
